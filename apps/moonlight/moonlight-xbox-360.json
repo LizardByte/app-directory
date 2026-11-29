@@ -1,5 +1,5 @@
 {
-  "id": "moonlight-360",
+  "id": "moonlight-xbox-360",
   "name": "Moonlight 360",
   "tagline": "Moonlight client for the Xbox 360 (RGH/JTAG)",
   "description": "An unofficial Moonlight client for RGH/JTAG Xbox 360 consoles, built with the open-source xsdk. Streams up to 1080p at 60 fps with MPEG-2 or H.264, and supports AirPlay mirroring, mouse and keyboard from the controller, Wake-on-LAN and a stats overlay.",

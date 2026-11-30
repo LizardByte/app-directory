@@ -5,7 +5,7 @@
     "name": "Sunshine",
     "description": "Self-hosted game stream host for Moonlight."
   },
-  "updated": "2026-11-29T04:59:12.712Z",
+  "updated": "2026-11-30T05:38:49.118Z",
   "apps": [
     {
       "id": "moonlight-embedded",
@@ -45,7 +45,14 @@
           "label": "Download on GitHub",
           "url": "https://github.com/irtimmer/moonlight-embedded/wiki/Packages"
         }
-      ]
+      ],
+      "github": {
+        "stars": 1678,
+        "openIssues": 121,
+        "forks": 411,
+        "lastUpdated": "2026-11-11T07:41:00Z",
+        "license": "GPL-3.0"
+      }
     },
     {
       "id": "moonlight-android",
@@ -107,7 +114,14 @@
           "url": "https://f-droid.org/packages/com.limelight",
           "img": "https://fdroid.gitlab.io/artwork/badge/get-it-on.png"
         }
-      ]
+      ],
+      "github": {
+        "stars": 7654,
+        "openIssues": 425,
+        "forks": 1881,
+        "lastUpdated": "2026-09-12T19:22:35Z",
+        "license": "GPL-3.0"
+      }
     },
     {
       "id": "moonlight-switch",
@@ -172,7 +186,14 @@
           "label": "Download on GitHub",
           "url": "https://github.com/XITRIX/Moonlight-Switch/releases"
         }
-      ]
+      ],
+      "github": {
+        "stars": 1721,
+        "openIssues": 163,
+        "forks": 147,
+        "lastUpdated": "2026-11-18T08:38:15Z",
+        "license": "GPL-3.0"
+      }
     },
     {
       "id": "moonlight-wiiu",
@@ -210,7 +231,14 @@
           "label": "Download on GitHub",
           "url": "https://github.com/GaryOderNichts/moonlight-wiiu#quick-start"
         }
-      ]
+      ],
+      "github": {
+        "stars": 219,
+        "openIssues": 45,
+        "forks": 38,
+        "lastUpdated": "2026-02-14T23:22:38Z",
+        "license": "GPL-3.0"
+      }
     },
     {
       "id": "moonlight-psp",
@@ -254,7 +282,14 @@
           "label": "Download on GitHub",
           "url": "https://github.com/k4idyn/Moonlight-PSP/releases"
         }
-      ]
+      ],
+      "github": {
+        "stars": 92,
+        "openIssues": 1,
+        "forks": 6,
+        "lastUpdated": "2026-10-05T05:01:33Z",
+        "license": "NOASSERTION"
+      }
     },
     {
       "id": "moonlight-vita",
@@ -300,7 +335,14 @@
           "label": "Download on GitHub",
           "url": "https://github.com/xyzz/vita-moonlight/releases"
         }
-      ]
+      ],
+      "github": {
+        "stars": 832,
+        "openIssues": 78,
+        "forks": 94,
+        "lastUpdated": "2026-11-17T16:53:34Z",
+        "license": "GPL-3.0"
+      }
     },
     {
       "id": "moonlight-n3ds",
@@ -338,7 +380,14 @@
           "label": "Download on GitHub",
           "url": "https://github.com/zoeyjodon/moonlight-N3DS"
         }
-      ]
+      ],
+      "github": {
+        "stars": 321,
+        "openIssues": 48,
+        "forks": 27,
+        "lastUpdated": "2026-03-18T15:31:38Z",
+        "license": "GPL-3.0"
+      }
     },
     {
       "id": "moonlight-xbox",
@@ -377,7 +426,14 @@
           "url": "https://apps.microsoft.com/store/detail/moonlight-uwp/9MW1BS08ZBTH",
           "img": "https://get.microsoft.com/images/en-us%20dark.svg"
         }
-      ]
+      ],
+      "github": {
+        "stars": 627,
+        "openIssues": 32,
+        "forks": 71,
+        "lastUpdated": "2026-11-09T18:49:38Z",
+        "license": "GPL-3.0"
+      }
     },
     {
       "id": "moonlight-ios",
@@ -442,7 +498,14 @@
           "url": "https://apps.apple.com/us/app/moonlight-game-streaming/id1000551566",
           "img": "https://developer.apple.com/app-store/marketing/guidelines/images/badge-download-on-apple-tv.svg"
         }
-      ]
+      ],
+      "github": {
+        "stars": 1737,
+        "openIssues": 192,
+        "forks": 695,
+        "lastUpdated": "2026-09-26T21:07:06Z",
+        "license": "GPL-3.0"
+      }
     },
     {
       "id": "moonlight-qt",
@@ -499,7 +562,14 @@
           "label": "Download on GitHub",
           "url": "https://github.com/moonlight-stream/moonlight-qt/releases"
         }
-      ]
+      ],
+      "github": {
+        "stars": 19865,
+        "openIssues": 595,
+        "forks": 1614,
+        "lastUpdated": "2026-11-30T04:20:58Z",
+        "license": "GPL-3.0"
+      }
     },
     {
       "id": "moonlight-tizen",
@@ -537,7 +607,14 @@
           "label": "Download on GitHub",
           "url": "https://github.com/brightcraft/moonlight-tizen/releases"
         }
-      ]
+      ],
+      "github": {
+        "stars": 370,
+        "openIssues": 0,
+        "forks": 42,
+        "lastUpdated": "2026-11-29T15:26:53Z",
+        "license": "GPL-3.0"
+      }
     },
     {
       "id": "moonlight-tv",
@@ -580,7 +657,14 @@
           "label": "Download on GitHub",
           "url": "https://github.com/mariotaku/moonlight-tv#download"
         }
-      ]
+      ],
+      "github": {
+        "stars": 1556,
+        "openIssues": 84,
+        "forks": 111,
+        "lastUpdated": "2026-11-21T13:29:41Z",
+        "license": "GPL-3.0"
+      }
     },
     {
       "id": "virtual-hid-driver",
@@ -625,7 +709,14 @@
           "label": "Buy a Windows license",
           "url": "https://buy.polar.sh/polar_cl_zj6Io5NVukXfZSl97ULtFvImfI5L1jbL2cSnc0Y72Pt"
         }
-      ]
+      ],
+      "github": {
+        "stars": 127,
+        "openIssues": 20,
+        "forks": 39,
+        "lastUpdated": "2026-11-23T14:26:00Z",
+        "license": "NOASSERTION"
+      }
     }
   ],
   "categories": [

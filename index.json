@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "updated": "2026-11-30T15:13:35.970Z",
+  "updated": "2026-12-01T13:36:11.362Z",
   "apps": [
     {
       "id": "moonlight-embedded",
@@ -42,9 +42,9 @@
         }
       ],
       "github": {
-        "stars": 1678,
+        "stars": 1679,
         "openIssues": 121,
-        "forks": 411,
+        "forks": 412,
         "lastUpdated": "2026-11-11T07:41:00Z",
         "license": "GPL-3.0"
       }
@@ -111,9 +111,9 @@
         }
       ],
       "github": {
-        "stars": 7660,
+        "stars": 7668,
         "openIssues": 425,
-        "forks": 1882,
+        "forks": 1890,
         "lastUpdated": "2026-09-12T19:22:35Z",
         "license": "GPL-3.0"
       }
@@ -279,7 +279,7 @@
         }
       ],
       "github": {
-        "stars": 92,
+        "stars": 93,
         "openIssues": 1,
         "forks": 6,
         "lastUpdated": "2026-10-05T05:01:33Z",
@@ -495,9 +495,9 @@
         }
       ],
       "github": {
-        "stars": 1736,
-        "openIssues": 192,
-        "forks": 697,
+        "stars": 1737,
+        "openIssues": 193,
+        "forks": 703,
         "lastUpdated": "2026-09-26T21:07:06Z",
         "license": "GPL-3.0"
       }
@@ -559,9 +559,9 @@
         }
       ],
       "github": {
-        "stars": 19877,
-        "openIssues": 595,
-        "forks": 1615,
+        "stars": 19891,
+        "openIssues": 596,
+        "forks": 1617,
         "lastUpdated": "2026-11-30T05:44:00Z",
         "license": "GPL-3.0"
       }
@@ -607,7 +607,7 @@
         "stars": 370,
         "openIssues": 0,
         "forks": 42,
-        "lastUpdated": "2026-11-29T15:26:53Z",
+        "lastUpdated": "2026-12-01T12:10:11Z",
         "license": "GPL-3.0"
       }
     },
@@ -654,9 +654,9 @@
         }
       ],
       "github": {
-        "stars": 1556,
+        "stars": 1557,
         "openIssues": 84,
-        "forks": 111,
+        "forks": 112,
         "lastUpdated": "2026-11-21T13:29:41Z",
         "license": "GPL-3.0"
       }
@@ -707,9 +707,9 @@
       ],
       "github": {
         "stars": 128,
-        "openIssues": 21,
+        "openIssues": 17,
         "forks": 40,
-        "lastUpdated": "2026-11-23T14:26:00Z",
+        "lastUpdated": "2026-12-01T03:50:40Z",
         "license": "NOASSERTION"
       }
     }

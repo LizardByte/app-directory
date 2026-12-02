@@ -1,0 +1,35 @@
+{
+  "id": "moonlight-xbox-360",
+  "name": "Moonlight 360",
+  "tagline": "Moonlight client for the Xbox 360 (RGH/JTAG)",
+  "description": "An unofficial Moonlight client for RGH/JTAG Xbox 360 consoles, built with the open-source xsdk. Streams up to 1080p at 60 fps with MPEG-2 or H.264, and supports AirPlay mirroring, mouse and keyboard from the controller, Wake-on-LAN and a stats overlay.",
+  "category": "client",
+  "platforms": ["console"],
+  "icon": "https://github.com/moonlight-stream.png",
+  "screenshots": [
+    "https://github.com/everythings-gonna-be-alright/moonlight360/raw/main/docs/screenshots/v0.4/tour.webp"
+  ],
+  "links": {
+    "github": "https://github.com/everythings-gonna-be-alright/moonlight360",
+    "download": "https://github.com/everythings-gonna-be-alright/moonlight360/releases/latest",
+    "documentation": "https://github.com/everythings-gonna-be-alright/moonlight360?tab=readme-ov-file"
+  },
+  "official": false,
+  "tags": ["streaming", "xbox", "xbox-360", "gaming"],
+  "compatibility": {
+    "sunshine": ">=0.1.0"
+  },
+  "icons": [
+    {
+      "src": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/icons/xbox.svg",
+      "alt": "Xbox 360",
+      "invert": true
+    }
+  ],
+  "downloads": [
+    {
+      "label": "Download on GitHub",
+      "url": "https://github.com/everythings-gonna-be-alright/moonlight360/releases/latest"
+    }
+  ]
+}

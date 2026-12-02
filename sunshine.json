@@ -5,7 +5,7 @@
     "name": "Sunshine",
     "description": "Self-hosted game stream host for Moonlight."
   },
-  "updated": "2026-12-02T16:30:38.520Z",
+  "updated": "2026-12-02T19:38:04.782Z",
   "apps": [
     {
       "id": "moonlight-embedded",
@@ -116,9 +116,9 @@
         }
       ],
       "github": {
-        "stars": 7687,
-        "openIssues": 426,
-        "forks": 1902,
+        "stars": 7689,
+        "openIssues": 427,
+        "forks": 1905,
         "lastUpdated": "2026-09-12T19:22:35Z",
         "license": "GPL-3.0"
       }
@@ -564,7 +564,7 @@
         }
       ],
       "github": {
-        "stars": 19920,
+        "stars": 19925,
         "openIssues": 597,
         "forks": 1620,
         "lastUpdated": "2026-11-30T05:44:00Z",
@@ -712,9 +712,9 @@
       ],
       "github": {
         "stars": 129,
-        "openIssues": 18,
+        "openIssues": 17,
         "forks": 39,
-        "lastUpdated": "2026-12-01T03:50:40Z",
+        "lastUpdated": "2026-12-02T18:24:07Z",
         "license": "NOASSERTION"
       }
     }

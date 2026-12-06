@@ -5,7 +5,7 @@
     "name": "Sunshine",
     "description": "Self-hosted game stream host for Moonlight."
   },
-  "updated": "2026-12-05T05:36:48.966Z",
+  "updated": "2026-12-06T05:16:18.706Z",
   "apps": [
     {
       "id": "moonlight-embedded",
@@ -116,9 +116,9 @@
         }
       ],
       "github": {
-        "stars": 7717,
+        "stars": 7728,
         "openIssues": 428,
-        "forks": 1919,
+        "forks": 1926,
         "lastUpdated": "2026-09-12T19:22:35Z",
         "license": "GPL-3.0"
       }
@@ -188,7 +188,7 @@
         }
       ],
       "github": {
-        "stars": 1732,
+        "stars": 1735,
         "openIssues": 164,
         "forks": 148,
         "lastUpdated": "2026-11-18T08:38:15Z",
@@ -500,9 +500,9 @@
         }
       ],
       "github": {
-        "stars": 1744,
+        "stars": 1745,
         "openIssues": 196,
-        "forks": 719,
+        "forks": 720,
         "lastUpdated": "2026-09-26T21:07:06Z",
         "license": "GPL-3.0"
       }
@@ -564,9 +564,9 @@
         }
       ],
       "github": {
-        "stars": 19985,
+        "stars": 20013,
         "openIssues": 598,
-        "forks": 1631,
+        "forks": 1635,
         "lastUpdated": "2026-12-04T03:09:18Z",
         "license": "GPL-3.0"
       }
@@ -609,10 +609,10 @@
         }
       ],
       "github": {
-        "stars": 376,
+        "stars": 377,
         "openIssues": 0,
         "forks": 42,
-        "lastUpdated": "2026-12-03T14:21:34Z",
+        "lastUpdated": "2026-12-05T12:05:40Z",
         "license": "GPL-3.0"
       }
     },
@@ -661,7 +661,7 @@
       "github": {
         "stars": 1562,
         "openIssues": 88,
-        "forks": 120,
+        "forks": 122,
         "lastUpdated": "2026-11-21T13:29:41Z",
         "license": "GPL-3.0"
       }
@@ -713,7 +713,7 @@
       "github": {
         "stars": 130,
         "openIssues": 19,
-        "forks": 42,
+        "forks": 44,
         "lastUpdated": "2026-12-04T13:53:28Z",
         "license": "NOASSERTION"
       }

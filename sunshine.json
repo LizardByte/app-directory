@@ -5,7 +5,7 @@
     "name": "Sunshine",
     "description": "Self-hosted game stream host for Moonlight."
   },
-  "updated": "2026-12-07T14:01:37.923Z",
+  "updated": "2026-12-08T09:21:57.898Z",
   "apps": [
     {
       "id": "moonlight-embedded",
@@ -116,9 +116,9 @@
         }
       ],
       "github": {
-        "stars": 7749,
-        "openIssues": 428,
-        "forks": 1938,
+        "stars": 7751,
+        "openIssues": 431,
+        "forks": 1943,
         "lastUpdated": "2026-09-12T19:22:35Z",
         "license": "GPL-3.0"
       }
@@ -188,10 +188,10 @@
         }
       ],
       "github": {
-        "stars": 1738,
-        "openIssues": 160,
-        "forks": 150,
-        "lastUpdated": "2026-12-07T13:56:45Z",
+        "stars": 1739,
+        "openIssues": 136,
+        "forks": 151,
+        "lastUpdated": "2026-12-07T23:14:02Z",
         "license": "GPL-3.0"
       }
     },
@@ -284,7 +284,7 @@
         }
       ],
       "github": {
-        "stars": 98,
+        "stars": 100,
         "openIssues": 1,
         "forks": 6,
         "lastUpdated": "2026-10-05T05:01:33Z",
@@ -337,7 +337,7 @@
         }
       ],
       "github": {
-        "stars": 832,
+        "stars": 833,
         "openIssues": 78,
         "forks": 94,
         "lastUpdated": "2026-11-17T16:53:34Z",
@@ -500,9 +500,9 @@
         }
       ],
       "github": {
-        "stars": 1746,
+        "stars": 1748,
         "openIssues": 196,
-        "forks": 734,
+        "forks": 738,
         "lastUpdated": "2026-09-26T21:07:06Z",
         "license": "GPL-3.0"
       }
@@ -564,9 +564,9 @@
         }
       ],
       "github": {
-        "stars": 20053,
-        "openIssues": 601,
-        "forks": 1636,
+        "stars": 20065,
+        "openIssues": 602,
+        "forks": 1639,
         "lastUpdated": "2026-12-06T18:58:28Z",
         "license": "GPL-3.0"
       }
@@ -609,7 +609,7 @@
         }
       ],
       "github": {
-        "stars": 376,
+        "stars": 378,
         "openIssues": 0,
         "forks": 42,
         "lastUpdated": "2026-12-07T10:10:35Z",
@@ -659,7 +659,7 @@
         }
       ],
       "github": {
-        "stars": 1564,
+        "stars": 1565,
         "openIssues": 87,
         "forks": 122,
         "lastUpdated": "2026-12-06T13:00:02Z",
@@ -711,7 +711,7 @@
         }
       ],
       "github": {
-        "stars": 131,
+        "stars": 134,
         "openIssues": 19,
         "forks": 44,
         "lastUpdated": "2026-12-04T13:53:28Z",

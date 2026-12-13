@@ -5,7 +5,7 @@
     "name": "Sunshine",
     "description": "Self-hosted game stream host for Moonlight."
   },
-  "updated": "2026-12-12T13:16:35.587Z",
+  "updated": "2026-12-13T11:09:27.250Z",
   "apps": [
     {
       "id": "moonlight-embedded",

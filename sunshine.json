@@ -5,7 +5,7 @@
     "name": "Sunshine",
     "description": "Self-hosted game stream host for Moonlight."
   },
-  "updated": "2026-12-14T13:34:24.191Z",
+  "updated": "2026-12-15T17:54:34.649Z",
   "apps": [
     {
       "id": "moonlight-embedded",
@@ -47,10 +47,10 @@
         }
       ],
       "github": {
-        "stars": 1680,
+        "stars": 1681,
         "openIssues": 121,
-        "forks": 412,
-        "lastUpdated": "2026-12-11T03:46:57Z",
+        "forks": 413,
+        "lastUpdated": "2026-12-15T06:38:50Z",
         "license": "GPL-3.0"
       }
     },
@@ -116,10 +116,10 @@
         }
       ],
       "github": {
-        "stars": 7801,
+        "stars": 7810,
         "openIssues": 435,
-        "forks": 1981,
-        "lastUpdated": "2026-12-10T23:35:38Z",
+        "forks": 1983,
+        "lastUpdated": "2026-12-15T06:12:32Z",
         "license": "GPL-3.0"
       }
     },
@@ -188,9 +188,9 @@
         }
       ],
       "github": {
-        "stars": 1749,
+        "stars": 1750,
         "openIssues": 143,
-        "forks": 150,
+        "forks": 152,
         "lastUpdated": "2026-12-08T17:49:09Z",
         "license": "GPL-3.0"
       }
@@ -284,7 +284,7 @@
         }
       ],
       "github": {
-        "stars": 105,
+        "stars": 106,
         "openIssues": 1,
         "forks": 7,
         "lastUpdated": "2026-10-05T05:01:33Z",
@@ -337,7 +337,7 @@
         }
       ],
       "github": {
-        "stars": 835,
+        "stars": 836,
         "openIssues": 78,
         "forks": 93,
         "lastUpdated": "2026-11-17T16:53:34Z",
@@ -429,8 +429,8 @@
       ],
       "github": {
         "stars": 626,
-        "openIssues": 32,
-        "forks": 71,
+        "openIssues": 33,
+        "forks": 72,
         "lastUpdated": "2026-11-09T18:49:38Z",
         "license": "GPL-3.0"
       }
@@ -501,9 +501,9 @@
       ],
       "github": {
         "stars": 1751,
-        "openIssues": 185,
-        "forks": 763,
-        "lastUpdated": "2026-12-11T02:42:13Z",
+        "openIssues": 186,
+        "forks": 766,
+        "lastUpdated": "2026-12-15T06:23:32Z",
         "license": "GPL-3.0"
       }
     },
@@ -564,10 +564,10 @@
         }
       ],
       "github": {
-        "stars": 20210,
-        "openIssues": 609,
-        "forks": 1660,
-        "lastUpdated": "2026-12-11T03:36:50Z",
+        "stars": 20246,
+        "openIssues": 607,
+        "forks": 1670,
+        "lastUpdated": "2026-12-15T08:34:14Z",
         "license": "GPL-3.0"
       }
     },
@@ -660,7 +660,7 @@
       ],
       "github": {
         "stars": 1574,
-        "openIssues": 87,
+        "openIssues": 88,
         "forks": 125,
         "lastUpdated": "2026-12-13T12:42:00Z",
         "license": "GPL-3.0"
@@ -711,8 +711,8 @@
         }
       ],
       "github": {
-        "stars": 139,
-        "openIssues": 21,
+        "stars": 141,
+        "openIssues": 20,
         "forks": 46,
         "lastUpdated": "2026-12-13T13:42:43Z",
         "license": "NOASSERTION"

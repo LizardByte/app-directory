@@ -5,7 +5,7 @@
     "name": "Sunshine",
     "description": "Self-hosted game stream host for Moonlight."
   },
-  "updated": "2026-12-16T10:46:30.826Z",
+  "updated": "2026-12-17T04:13:39.692Z",
   "apps": [
     {
       "id": "moonlight-embedded",
@@ -116,9 +116,9 @@
         }
       ],
       "github": {
-        "stars": 7824,
-        "openIssues": 434,
-        "forks": 1991,
+        "stars": 7831,
+        "openIssues": 435,
+        "forks": 1995,
         "lastUpdated": "2026-12-15T06:12:32Z",
         "license": "GPL-3.0"
       }
@@ -337,7 +337,7 @@
         }
       ],
       "github": {
-        "stars": 836,
+        "stars": 837,
         "openIssues": 78,
         "forks": 94,
         "lastUpdated": "2026-11-17T16:53:34Z",
@@ -500,9 +500,9 @@
         }
       ],
       "github": {
-        "stars": 1752,
+        "stars": 1753,
         "openIssues": 186,
-        "forks": 768,
+        "forks": 771,
         "lastUpdated": "2026-12-16T04:53:53Z",
         "license": "GPL-3.0"
       }
@@ -564,9 +564,9 @@
         }
       ],
       "github": {
-        "stars": 20265,
+        "stars": 20272,
         "openIssues": 609,
-        "forks": 1674,
+        "forks": 1678,
         "lastUpdated": "2026-12-16T02:10:36Z",
         "license": "GPL-3.0"
       }
@@ -611,8 +611,8 @@
       "github": {
         "stars": 387,
         "openIssues": 0,
-        "forks": 43,
-        "lastUpdated": "2026-12-14T11:37:01Z",
+        "forks": 42,
+        "lastUpdated": "2026-12-16T13:13:30Z",
         "license": "GPL-3.0"
       }
     },
@@ -660,9 +660,9 @@
       ],
       "github": {
         "stars": 1574,
-        "openIssues": 88,
-        "forks": 125,
-        "lastUpdated": "2026-12-13T12:42:00Z",
+        "openIssues": 86,
+        "forks": 124,
+        "lastUpdated": "2026-12-16T12:11:11Z",
         "license": "GPL-3.0"
       }
     },
@@ -711,7 +711,7 @@
         }
       ],
       "github": {
-        "stars": 141,
+        "stars": 143,
         "openIssues": 20,
         "forks": 46,
         "lastUpdated": "2026-12-13T13:42:43Z",

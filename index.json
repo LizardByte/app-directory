@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "updated": "2026-12-18T03:34:04.292Z",
+  "updated": "2026-12-19T03:29:16.862Z",
   "apps": [
     {
       "id": "moonlight-embedded",
@@ -111,9 +111,9 @@
         }
       ],
       "github": {
-        "stars": 7840,
+        "stars": 7850,
         "openIssues": 434,
-        "forks": 2000,
+        "forks": 2005,
         "lastUpdated": "2026-12-15T06:12:32Z",
         "license": "GPL-3.0"
       }
@@ -377,7 +377,7 @@
         }
       ],
       "github": {
-        "stars": 323,
+        "stars": 324,
         "openIssues": 48,
         "forks": 26,
         "lastUpdated": "2026-03-18T15:31:38Z",
@@ -495,9 +495,9 @@
         }
       ],
       "github": {
-        "stars": 1755,
+        "stars": 1756,
         "openIssues": 186,
-        "forks": 776,
+        "forks": 780,
         "lastUpdated": "2026-12-16T04:53:53Z",
         "license": "GPL-3.0"
       }
@@ -559,10 +559,10 @@
         }
       ],
       "github": {
-        "stars": 20292,
-        "openIssues": 613,
-        "forks": 1686,
-        "lastUpdated": "2026-12-16T02:10:36Z",
+        "stars": 20319,
+        "openIssues": 612,
+        "forks": 1690,
+        "lastUpdated": "2026-12-19T01:50:53Z",
         "license": "GPL-3.0"
       }
     },
@@ -604,10 +604,10 @@
         }
       ],
       "github": {
-        "stars": 387,
+        "stars": 388,
         "openIssues": 0,
         "forks": 43,
-        "lastUpdated": "2026-12-16T13:13:30Z",
+        "lastUpdated": "2026-12-18T10:11:13Z",
         "license": "GPL-3.0"
       }
     },
@@ -707,7 +707,7 @@
       ],
       "github": {
         "stars": 144,
-        "openIssues": 20,
+        "openIssues": 21,
         "forks": 46,
         "lastUpdated": "2026-12-13T13:42:43Z",
         "license": "NOASSERTION"

@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "updated": "2026-12-20T03:10:21.764Z",
+  "updated": "2026-12-21T03:33:06.779Z",
   "apps": [
     {
       "id": "moonlight-embedded",
@@ -43,9 +43,9 @@
       ],
       "github": {
         "stars": 1681,
-        "openIssues": 122,
+        "openIssues": 120,
         "forks": 416,
-        "lastUpdated": "2026-12-19T20:39:12Z",
+        "lastUpdated": "2026-12-20T06:40:42Z",
         "license": "GPL-3.0"
       }
     },
@@ -111,9 +111,9 @@
         }
       ],
       "github": {
-        "stars": 7859,
+        "stars": 7870,
         "openIssues": 437,
-        "forks": 2018,
+        "forks": 2024,
         "lastUpdated": "2026-12-19T20:16:11Z",
         "license": "GPL-3.0"
       }
@@ -183,7 +183,7 @@
         }
       ],
       "github": {
-        "stars": 1754,
+        "stars": 1757,
         "openIssues": 143,
         "forks": 155,
         "lastUpdated": "2026-12-08T17:49:09Z",
@@ -496,8 +496,8 @@
       ],
       "github": {
         "stars": 1756,
-        "openIssues": 187,
-        "forks": 782,
+        "openIssues": 190,
+        "forks": 787,
         "lastUpdated": "2026-12-19T21:08:37Z",
         "license": "GPL-3.0"
       }
@@ -559,10 +559,10 @@
         }
       ],
       "github": {
-        "stars": 20341,
+        "stars": 20353,
         "openIssues": 613,
-        "forks": 1696,
-        "lastUpdated": "2026-12-19T19:32:41Z",
+        "forks": 1699,
+        "lastUpdated": "2026-12-21T01:41:10Z",
         "license": "GPL-3.0"
       }
     },
@@ -604,9 +604,9 @@
         }
       ],
       "github": {
-        "stars": 389,
+        "stars": 390,
         "openIssues": 0,
-        "forks": 46,
+        "forks": 47,
         "lastUpdated": "2026-12-18T10:11:13Z",
         "license": "GPL-3.0"
       }
@@ -706,10 +706,10 @@
         }
       ],
       "github": {
-        "stars": 146,
-        "openIssues": 21,
+        "stars": 148,
+        "openIssues": 19,
         "forks": 46,
-        "lastUpdated": "2026-12-13T13:42:43Z",
+        "lastUpdated": "2026-12-21T03:31:14Z",
         "license": "NOASSERTION"
       }
     }

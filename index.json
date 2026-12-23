@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "updated": "2026-12-22T05:06:22.106Z",
+  "updated": "2026-12-23T04:23:16.295Z",
   "apps": [
     {
       "id": "moonlight-embedded",
@@ -42,9 +42,9 @@
         }
       ],
       "github": {
-        "stars": 1681,
+        "stars": 1682,
         "openIssues": 120,
-        "forks": 412,
+        "forks": 413,
         "lastUpdated": "2026-12-20T06:40:42Z",
         "license": "GPL-3.0"
       }
@@ -111,10 +111,10 @@
         }
       ],
       "github": {
-        "stars": 7881,
-        "openIssues": 438,
-        "forks": 2031,
-        "lastUpdated": "2026-12-19T20:16:11Z",
+        "stars": 7895,
+        "openIssues": 435,
+        "forks": 2035,
+        "lastUpdated": "2026-12-23T01:33:26Z",
         "license": "GPL-3.0"
       }
     },
@@ -183,9 +183,9 @@
         }
       ],
       "github": {
-        "stars": 1759,
+        "stars": 1760,
         "openIssues": 143,
-        "forks": 156,
+        "forks": 157,
         "lastUpdated": "2026-12-08T17:49:09Z",
         "license": "GPL-3.0"
       }
@@ -230,7 +230,7 @@
       "github": {
         "stars": 219,
         "openIssues": 45,
-        "forks": 39,
+        "forks": 40,
         "lastUpdated": "2026-02-14T23:22:38Z",
         "license": "GPL-3.0"
       }
@@ -279,7 +279,7 @@
         }
       ],
       "github": {
-        "stars": 107,
+        "stars": 109,
         "openIssues": 1,
         "forks": 7,
         "lastUpdated": "2026-10-05T05:01:33Z",
@@ -495,10 +495,10 @@
         }
       ],
       "github": {
-        "stars": 1757,
+        "stars": 1759,
         "openIssues": 192,
-        "forks": 794,
-        "lastUpdated": "2026-12-19T21:08:37Z",
+        "forks": 797,
+        "lastUpdated": "2026-12-23T01:15:35Z",
         "license": "GPL-3.0"
       }
     },
@@ -559,10 +559,10 @@
         }
       ],
       "github": {
-        "stars": 20376,
-        "openIssues": 614,
-        "forks": 1703,
-        "lastUpdated": "2026-12-21T23:03:34Z",
+        "stars": 20401,
+        "openIssues": 611,
+        "forks": 1706,
+        "lastUpdated": "2026-12-23T01:09:48Z",
         "license": "GPL-3.0"
       }
     },
@@ -706,8 +706,8 @@
         }
       ],
       "github": {
-        "stars": 150,
-        "openIssues": 18,
+        "stars": 152,
+        "openIssues": 20,
         "forks": 46,
         "lastUpdated": "2026-12-21T03:31:14Z",
         "license": "NOASSERTION"

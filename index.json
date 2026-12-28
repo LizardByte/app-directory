@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "updated": "2026-12-27T03:49:54.458Z",
+  "updated": "2026-12-28T04:14:27.163Z",
   "apps": [
     {
       "id": "moonlight-embedded",
@@ -44,7 +44,7 @@
       "github": {
         "stars": 1684,
         "openIssues": 122,
-        "forks": 413,
+        "forks": 414,
         "lastUpdated": "2026-12-26T21:37:40Z",
         "license": "GPL-3.0"
       }
@@ -111,9 +111,9 @@
         }
       ],
       "github": {
-        "stars": 7928,
-        "openIssues": 437,
-        "forks": 2069,
+        "stars": 7940,
+        "openIssues": 438,
+        "forks": 2078,
         "lastUpdated": "2026-12-26T23:44:58Z",
         "license": "GPL-3.0"
       }
@@ -185,7 +185,7 @@
       "github": {
         "stars": 1766,
         "openIssues": 143,
-        "forks": 158,
+        "forks": 160,
         "lastUpdated": "2026-12-08T17:49:09Z",
         "license": "GPL-3.0"
       }
@@ -378,8 +378,8 @@
       ],
       "github": {
         "stars": 325,
-        "openIssues": 49,
-        "forks": 26,
+        "openIssues": 50,
+        "forks": 27,
         "lastUpdated": "2026-03-18T15:31:38Z",
         "license": "GPL-3.0"
       }
@@ -495,9 +495,9 @@
         }
       ],
       "github": {
-        "stars": 1765,
+        "stars": 1766,
         "openIssues": 187,
-        "forks": 810,
+        "forks": 813,
         "lastUpdated": "2026-12-27T02:11:23Z",
         "license": "GPL-3.0"
       }
@@ -559,10 +559,10 @@
         }
       ],
       "github": {
-        "stars": 20532,
-        "openIssues": 615,
-        "forks": 1725,
-        "lastUpdated": "2026-12-26T23:08:54Z",
+        "stars": 20552,
+        "openIssues": 616,
+        "forks": 1728,
+        "lastUpdated": "2026-12-28T02:59:35Z",
         "license": "GPL-3.0"
       }
     },
@@ -604,9 +604,9 @@
         }
       ],
       "github": {
-        "stars": 394,
+        "stars": 395,
         "openIssues": 0,
-        "forks": 48,
+        "forks": 49,
         "lastUpdated": "2026-12-18T10:11:13Z",
         "license": "GPL-3.0"
       }
@@ -654,10 +654,10 @@
         }
       ],
       "github": {
-        "stars": 1585,
-        "openIssues": 86,
+        "stars": 1586,
+        "openIssues": 87,
         "forks": 131,
-        "lastUpdated": "2026-12-16T12:11:11Z",
+        "lastUpdated": "2026-12-27T04:41:10Z",
         "license": "GPL-3.0"
       }
     },
@@ -706,7 +706,7 @@
         }
       ],
       "github": {
-        "stars": 157,
+        "stars": 158,
         "openIssues": 14,
         "forks": 45,
         "lastUpdated": "2026-12-26T22:17:16Z",
